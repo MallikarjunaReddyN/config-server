@@ -1,0 +1,13 @@
+server:
+  port: 8888
+spring:
+  application:
+    name: config_server
+  cloud:
+    config:
+      server:
+        bootstrap: true
+        git:
+          uri: ${GITHUB_URL}
+          search-paths: '{application}'
+          clone-on-start: true
